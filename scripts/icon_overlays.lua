@@ -72,6 +72,7 @@ function create_overlay_from_icons(icons, shift, scale)
       original_shift[1] * scale + shift[1],
       original_shift[2] * scale + shift[2],
     }
+    icon.floating = true
   end
   return icons
 end
