@@ -55,6 +55,16 @@ Mods = {
     control = true,
     order = "bc",
   },
+
+  ["maraxsis"] = {
+    updates = true,
+  },
+  ["planet-muluna"] = {
+    updates = true,
+  },
+  ["selene"] = {
+    data = true,
+  },
   ["Ultracube"] = {
     data = true,
     updates = true,
