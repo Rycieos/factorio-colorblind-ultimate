@@ -12,7 +12,7 @@ apply_prototypes(prototypes)
 ---@param item string
 ---@param recipe string
 local function do_replace_casting(item, recipe)
-  if config(item .. "-icon-replacement") or config(item .. "-icon-overlay") ~= Options.none then
+  if config_prototype_enabled(item) then
     replace_casting_recipe(recipe)
   end
 end

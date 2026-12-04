@@ -6,7 +6,7 @@ local prototypes = require("data.Ultracube.prototypes")
 apply_prototypes(prototypes)
 
 -- Fluid recipes
-if prototypes["cube-gelatinous-tar"].enabled or config("coal") ~= Options.none then
+if prototypes["cube-gelatinous-tar"].enabled or config_prototype_enabled("coal") then
   local recipe = data:get("recipe", "cube-improved-gelatinous-tar")
   if recipe then
     replace_icons(
@@ -137,7 +137,7 @@ if prototypes["cube-mineral-water"].enabled then
   end
 end
 
-if config("water") ~= Options.none then
+if config_prototype_enabled("water") then
   local recipe = data:get("recipe", "cube-sand-dilution")
   if recipe then
     replace_icons(

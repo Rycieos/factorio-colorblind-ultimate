@@ -5,7 +5,7 @@ require("scripts.utils")
 -- Compatability
 -- Work around bug in Ultracube.
 -- https://github.com/grandseiken/factorio-ultracube/pull/26
-if config("coal") ~= Options.none then
+if config_prototype_enabled("coal") then
   local source = data:get("item", "coal")
   local proto = data:get("item", "coal-ultralocomotion")
   if source and proto then
@@ -13,7 +13,7 @@ if config("coal") ~= Options.none then
   end
 end
 
-if config("nuclear-fuel") ~= Options.none then
+if config_prototype_enabled("nuclear-fuel") then
   local source = data:get("item", "cube-nuclear-fuel")
   local proto = data:get("item", "cube-nuclear-fuel-ultralocomotion")
   if source and proto then
