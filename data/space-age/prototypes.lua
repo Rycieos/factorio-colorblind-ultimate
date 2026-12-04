@@ -162,13 +162,13 @@ local prototypes = {
   ["fluoroketone-hot"] = {
     type = "fluid",
     localised_name = { "fluid-name.fluoroketone-hot" },
-    icon_overlay = "fire",
+    icon_overlay_from = { "virtual-signal", "signal-thermometer-red" },
     text_overlay = "Fh",
   },
   ["fluoroketone-cold"] = {
     type = "fluid",
     localised_name = { "fluid-name.fluoroketone-cold" },
-    icon_overlay = "snowflake",
+    icon_overlay_from = { "virtual-signal", "signal-thermometer-blue" },
     text_overlay = "Fc",
   },
 }

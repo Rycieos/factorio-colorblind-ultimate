@@ -16,7 +16,7 @@ local prototypes = {
   },
   ["ske_hot_heavy_water"] = {
     type = "fluid",
-    icon_overlay = "fire",
+    icon_overlay_from = { "virtual-signal", "signal-thermometer-red" },
     text_overlay = "H",
     localised_name = { "fluid-name.ske_hot_heavy_water" },
   },
@@ -38,7 +38,7 @@ local prototypes = {
   },
   ["ske_hot_lithium"] = {
     type = "fluid",
-    icon_overlay = "fire",
+    icon_overlay_from = { "virtual-signal", "signal-thermometer-red" },
     text_overlay = "H",
     localised_name = { "fluid-name.ske_hot_lithium" },
     nested_prototypes = {
@@ -87,12 +87,14 @@ local prototypes = {
     text_overlay = "DT",
     nested_prototypes = {
       { "item", "ske_empty_dt_canister" },
+      { "recipe", "ske_dt_fuel_cell" },
+      { "recipe", "ske_empty_dt_canister" },
     },
   },
   ["ske_ammonia_chilled_plate"] = {
     type = "item",
-    icon_overlay_from = { "fluid", "ammonia" },
-    text_overlay = "A",
+    icon_overlay_from = { "virtual-signal", "signal-thermometer-blue" },
+    text_overlay = "C",
   },
   ["iridium-plate"] = {
     type = "item",

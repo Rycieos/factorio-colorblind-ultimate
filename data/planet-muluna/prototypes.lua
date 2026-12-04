@@ -29,7 +29,7 @@ local prototypes = {
   },
   ["cooled-steam"] = {
     type = "fluid",
-    icon_overlay = "snowflake",
+    icon_overlay_from = { "virtual-signal", "signal-thermometer-blue" },
     text_overlay = "C",
     localised_name = { "fluid-name.cooled-steam" },
   },
