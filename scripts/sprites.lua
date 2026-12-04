@@ -155,18 +155,18 @@ local function overlay_sprite4way(obj, sprite, sprite2)
 end
 
 ---@alias SpriteObj
----|data.CraftingMachineGraphicsSet
 ---|data.CraftingMachinePrototype
 ---|data.InserterPrototype
 ---|data.LoaderPrototype
 ---|data.LogisticContainerPrototype
----|data.MiningDrillGraphicsSet
 ---|data.MiningDrillPrototype
 ---|data.RobotDoorSpecification
 ---|data.SplitterPrototype
+---|data.ThrusterPrototype
 ---|data.TrainStopLight
 ---|data.TransportBeltConnectablePrototype
 ---|data.UndergroundBeltPrototype
+---|data.WorkingVisualisations
 
 -- Overlay sprites over a prototype that may have animations or sprites.
 ---@param obj? SpriteObj
@@ -178,6 +178,9 @@ function overlay_sprites(obj, sprite, sprite2)
   end
   if obj.animation then
     overlay_animation4way(obj.animation, sprite, sprite2)
+  end
+  if obj.idle_animation then
+    overlay_animation4way(obj.idle_animation, sprite, sprite2)
   end
   overlay_sprites(obj.graphics_set, sprite, sprite2)
   overlay_sprites(obj.graphics_set_flipped, sprite, sprite2)

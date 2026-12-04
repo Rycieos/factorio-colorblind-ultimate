@@ -56,14 +56,47 @@ Mods = {
     order = "bc",
   },
 
+  ["Cerys-Moon-of-Fulgora"] = {
+    data = true,
+    settings = true,
+    order = "c-cerys",
+  },
   ["maraxsis"] = {
+    data = true,
     updates = true,
+    settings = true,
+    order = "c-maraxsis",
+  },
+  ["planet-crucible"] = {
+    data = true,
+    settings = true,
+    order = "c-crucible",
   },
   ["planet-muluna"] = {
+    data = true,
     updates = true,
+    settings = true,
+    order = "c-muluna",
+  },
+  ["rigor-module"] = {
+    data = true,
+    settings = true,
+    order = "c-rigor-module",
+  },
+  ["rubia"] = {
+    data = true,
+    settings = true,
+    order = "c-rubia",
   },
   ["selene"] = {
     data = true,
+    settings = true,
+    order = "c-selene",
+  },
+  ["skewer_planet_vesta"] = {
+    data = true,
+    settings = true,
+    order = "c-vesta",
   },
   ["Ultracube"] = {
     data = true,
@@ -119,7 +152,10 @@ end
 ---@param obj data.EntityPrototype
 ---@return data.ItemPrototype | false
 function get_item_from_entity(obj)
-  return data:get("item", obj.minable.result) --[[@as data.ItemPrototype|false]]
+  if obj.minable then
+    return data:get("item", obj.minable.result) --[[@as data.ItemPrototype|false]]
+  end
+  return false
 end
 
 -- Get the unique config ID corresponding to name.

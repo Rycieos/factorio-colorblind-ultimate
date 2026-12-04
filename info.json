@@ -10,9 +10,14 @@
       "? quality >= 2.1.7",
       "? space-age >= 2.1.7",
 
+      "? Cerys-Moon-of-Fulgora",
       "? maraxsis",
+      "? planet-crucible",
       "? planet-muluna",
+      "? rigor-module",
+      "? rubia",
       "? selene",
+      "? skewer_planet_vesta",
       "? Ultracube >= 0.2.0"
   ],
   "description": "Ultimate options for color blindness accessibility. Includes custom icons, sprites, icon and sprite overlays, text overlays, customizable wire colors, customizable game and map overlay colors, and customizable technology background colors. Everything is individually customizable. Can be removed without affecting save games.",

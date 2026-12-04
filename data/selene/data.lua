@@ -1,4 +1,8 @@
 require("scripts.config")
+require("scripts.updates")
+
+local prototypes = require("data.selene.prototypes")
+apply_prototypes(prototypes)
 
 -- Compatability
 -- Work around bug.
