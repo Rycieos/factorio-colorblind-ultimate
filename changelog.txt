@@ -1,4 +1,24 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.9.0
+Date: 2026-12-04
+  Features:
+    - Support Cerys mod.
+    - Support Maraxsis mod.
+    - Support Muluna, Moon of Nauvis mod.
+    - Support Planet Crucible mod.
+    - Support Planet Rubia mod.
+    - Support Planet Vesta mod.
+    - Support Rigor Module mod.
+    - Support Selene: Lunar Exploitation mod.
+
+  Changes:
+    - Change fluoroketone icons to be thermometers instead of
+      flame and snowflake.
+
+  Bugfixes:
+    - Fix Ultracube replacements happening when they didn't need to.
+
+---------------------------------------------------------------------------------------------------
 Version: 2.8.0
 Date: 2026-08-21
   Features:
